@@ -2,9 +2,8 @@
 
 Computer Science student at UCF building full-stack and desktop applications, from offline
 software a small business runs every day to deployed web apps with tested, layered backends.
-Looking for **software engineering internships and new-grad roles**.
 
-[Portfolio](https://minhthienpham.me) · [LinkedIn](https://www.linkedin.com/in/minthp/) · [Email](mailto:phamminhthien065@gmail.com)
+[Portfolio](https://minhthien-pham.github.io/) · [LinkedIn](https://www.linkedin.com/in/minthp/) · [Email](mailto:phamminhthien065@gmail.com)
 
 ## Featured projects
 
@@ -12,11 +11,15 @@ Looking for **software engineering internships and new-grad roles**.
 
 ![Front desk checkout: services added for a technician, the customer greeted on the tablet, payment, receipt and points awarded](assets/nail-salon-pos.gif)
 
-An offline-first point-of-sale desktop app that runs a nail salon's front desk: technician turn
-rotation, checkout, payroll, loyalty and gift cards, with a customer check-in tablet on the salon
-Wi-Fi.
+Built an offline-first POS that replaced paper checkout and payroll at a nail salon. It supports
+about 700 checkouts per month and automatically splits earnings when multiple technicians work
+on the same ticket.
 
-- **Real users:** used daily by one salon and supports about 700 checkouts per month.
+I also built the salon’s bilingual website, where customers can browse services, check opening
+hours, get directions, and book through Square.
+
+![Nail Bar & Spa website showing online booking, a nail design and the service menu](assets/nailbarstcloud.jpg)
+
 - **Business rules in code:** fair turn rotation with three turn types, one ticket split across
   technicians, mixed payments and tips, commission payroll and profit reporting.
 - **Engineering:** Clean Architecture modules with ports and repositories, atomic SQLite
@@ -25,7 +28,9 @@ Wi-Fi.
 
 **Electron · React · TypeScript · SQLite · Express + WebSocket · Vitest**
 
-[Live demo](https://minh-nail-pos.vercel.app) · Source code: private repository, walkthrough on request
+[POS demo](https://minh-nail-pos.vercel.app) · [Live salon website](https://nailbarstcloud.com/)
+
+POS source code: private repository, walkthrough on request.
 
 ### Crew View · Chrome extension for project signup planning
 
@@ -59,37 +64,9 @@ listing for photos, facts and open houses.
 
 [Live demo](https://idx-exchange-three.vercel.app) · [Source code](https://github.com/MinhThien-Pham/IDX-exchange)
 
-### [Volunteer Social Hub](https://github.com/MinhThien-Pham/Volunteer-Social-Hub)
+## Research at UCF
 
-![Browsing the community feed, filtering by category, searching and opening a post with an image carousel](assets/volunteer-social-hub.gif)
-
-A volunteer community forum for sharing opportunities, experiences, questions and resources,
-built as the CodePath WEB102 final project.
-
-- **Accounts and content:** sign-up and login, public profiles, categorized posts, up to six
-  ordered images per post in a custom carousel, comments, search, sorting and upvotes.
-- **Security in the database:** Row Level Security and least-privilege grants, upvotes through a
-  scoped RPC, and storage upload policies limited to the user's own paths.
-- **Serverless:** the app talks directly to Supabase, with no custom backend server.
-
-**React · Vite · Supabase (PostgreSQL, Auth, Storage) · Netlify**
-
-[Live demo](https://volunteer-social-hub.netlify.app/) · [Source code](https://github.com/MinhThien-Pham/Volunteer-Social-Hub)
-
-### [MLC-CLI Build Service](https://github.com/MinhThien-Pham/fastapi-mlc-docker)
-
-A FastAPI and Docker service that turns an LLM model build workflow into repeatable APIs for
-model preparation, quantization, compilation, runtime checks and local chat.
-
-- **Reproducible builds:** the upstream build tool is pinned to a verified commit inside the
-  Docker image, and generated artifacts persist across container restarts.
-- **Observable long jobs:** build, quantize and compile steps stream progress live over
-  Server-Sent Events.
-- **Guardrails:** typed request schemas, status checks and tests around the API.
-
-**Python · FastAPI · Docker · CUDA · Server-Sent Events**
-
-[Source code](https://github.com/MinhThien-Pham/fastapi-mlc-docker) · [API reference](https://github.com/MinhThien-Pham/fastapi-mlc-docker/blob/main/docs/API_ENDPOINTS.md)
+- [MLC-CLI Build Service](https://github.com/MinhThien-Pham/fastapi-mlc-docker) — Built a FastAPI service that made model builds repeatable for the research team’s benchmarks. [Linux build and runtime fixes merged upstream](https://github.com/ballinyouup/mlc-cli/pull/4).
 
 ## Skills
 
