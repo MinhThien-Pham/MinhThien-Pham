@@ -47,12 +47,12 @@ and confirmation.
 
 [Live demo](https://crew-view-app.vercel.app/demo) · Source code: private repository, walkthrough on request
 
-### [IDX Exchange](https://github.com/MinhThien-Pham/IDX-exchange) · property search over 55,000 listings
+### [IDX Exchange](https://github.com/MinhThien-Pham/IDX-exchange) · property search over 55,209 listings
 
 ![Searching San Diego with filters, opening a listing and returning to the same results](assets/idx-exchange.gif)
 
 A public rebuild of the residential property search I built during my IDX Exchange internship.
-Visitors filter about 55,000 MLS listings by location, budget, rooms and home type, then open a
+Visitors filter 55,209 MLS listings by location, budget, rooms and home type, then open a
 listing for photos, facts and open houses.
 
 - **Full stack, deployed:** React web app and Express API on Vercel, PostgreSQL on Neon, with
