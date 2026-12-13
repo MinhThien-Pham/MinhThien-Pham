@@ -34,6 +34,8 @@ POS source code: private repository, walkthrough on request.
 
 ### Crew View · Chrome extension for project signup planning
 
+![Crew View dashboard with mock data: project counts, a list of projects with signup status, and a map of projects by state](assets/crew-view.jpg)
+
 Crew View brings project dates, locations, open spots and your signup status into one dashboard.
 It syncs project information on demand after consent and opens the original portal for signup
 and confirmation.
@@ -43,7 +45,7 @@ and confirmation.
 
 **React · TypeScript · Vite · Chrome Extension MV3 · Vitest**
 
-[Project page](https://crew-view-app.vercel.app) · Source code: private repository, walkthrough on request
+[Live demo](https://crew-view-app.vercel.app/demo) · Source code: private repository, walkthrough on request
 
 ### [IDX Exchange](https://github.com/MinhThien-Pham/IDX-exchange) · property search over 55,000 listings
 
