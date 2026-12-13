@@ -8,15 +8,15 @@ Looking for **software engineering internships and new-grad roles**.
 
 ## Featured projects
 
-### Nail Salon POS · in daily use at a nail salon
+### Nail Salon POS · full-stack desktop app in daily use
 
 ![Front desk checkout: services added for a technician, the customer greeted on the tablet, payment, receipt and points awarded](assets/nail-salon-pos.gif)
 
-An offline point-of-sale desktop app that runs a nail salon's front desk: technician turn
+An offline-first point-of-sale desktop app that runs a nail salon's front desk: technician turn
 rotation, checkout, payroll, loyalty and gift cards, with a customer check-in tablet on the salon
 Wi-Fi.
 
-- **Real users:** built for one salon and used there every day.
+- **Real users:** used daily by one salon and supports about 700 checkouts per month.
 - **Business rules in code:** fair turn rotation with three turn types, one ticket split across
   technicians, mixed payments and tips, commission payroll and profit reporting.
 - **Engineering:** Clean Architecture modules with ports and repositories, atomic SQLite
@@ -27,13 +27,26 @@ Wi-Fi.
 
 [Live demo](https://minh-nail-pos.vercel.app) · Source code: private repository, walkthrough on request
 
+### Crew View · Chrome extension for project signup planning
+
+Crew View brings project dates, locations, open spots and your signup status into one dashboard.
+It syncs project information on demand after consent and opens the original portal for signup
+and confirmation.
+
+- **Privacy:** no developer backend or analytics. Saved projects and settings stay in the browser.
+- **Dashboard:** project filters, a map and work history in one place.
+
+**React · TypeScript · Vite · Chrome Extension MV3 · Vitest**
+
+[Project page](https://crew-view-app.vercel.app) · Source code: private repository, walkthrough on request
+
 ### [IDX Exchange](https://github.com/MinhThien-Pham/IDX-exchange) · property search over 55,000 listings
 
 ![Searching San Diego with filters, opening a listing and returning to the same results](assets/idx-exchange.gif)
 
-A residential property search built for the IDX Exchange Software Development Engineer
-Internship. Visitors filter about 55,000 MLS listings by location, budget, rooms and home type,
-then open a listing for photos, facts and open houses.
+A public rebuild of the residential property search I built during my IDX Exchange internship.
+Visitors filter about 55,000 MLS listings by location, budget, rooms and home type, then open a
+listing for photos, facts and open houses.
 
 - **Full stack, deployed:** React web app and Express API on Vercel, PostgreSQL on Neon, with
   shared Zod contracts validating every request and response.
@@ -45,25 +58,6 @@ then open a listing for photos, facts and open houses.
 **TypeScript · React · Express · PostgreSQL · Drizzle · Playwright · Vercel**
 
 [Live demo](https://idx-exchange-three.vercel.app) · [Source code](https://github.com/MinhThien-Pham/IDX-exchange)
-
-### USH Crew · Chrome extension for volunteer project signup
-
-![USH Crew dashboard with a summary strip, project table and map of the United States](assets/ush-crew-dashboard.png)
-
-A Manifest V3 Chrome extension that puts every current U.S. Hunger project on one page: your
-status in each, open spots and a map, with apply, confirm and withdraw in place.
-
-- **Privacy by design:** no developer server and no analytics; the extension reads nothing until
-  the user consents, and never stores a password or token.
-- **Product depth:** URL-shareable filters, a US map with per-state counts, a work-history tab and
-  a guided tour.
-- **Engineering:** the extension's four separate execution contexts (dashboard, content script,
-  page-world script, background worker) with a message protocol between them; project
-  descriptions are sanitized with DOMPurify; unit tests with Vitest.
-
-**React 19 · TypeScript · Vite · Chrome Extension MV3 · Vitest**
-
-[Live demo with sample data](https://ush-crew.vercel.app) · Source code: private repository, walkthrough on request
 
 ### [Volunteer Social Hub](https://github.com/MinhThien-Pham/Volunteer-Social-Hub)
 
